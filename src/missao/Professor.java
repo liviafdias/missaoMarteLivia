@@ -4,4 +4,10 @@ public class Professor extends Passageiro {
     public Professor(String nome, int x, int y) {
         super(nome, "Professor", x, y);
     }
+
+    // exc. 4
+    @Override
+    public int getPontuacao() {
+        return 10;
+    }
 }

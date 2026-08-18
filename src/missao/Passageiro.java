@@ -15,6 +15,7 @@ public class Passageiro {
 
     public String getNome() { return nome; }
     public String getTipo() { return tipo; }
+    public int getPontuacao() { return 10;}
     public int getX() { return x; }
     public int getY() { return y; }
 }
