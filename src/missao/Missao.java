@@ -65,6 +65,7 @@ public class Missao {
     // exc. 7
     private boolean posicaoOcupada(int x, int y, Inimigo ignorar) {
         if (nave.getX() == x && nave.getY() == y) return true;
+        if (x==0 && y== 0) return true;
         for (Passageiro p : passageiros) {
             if (p.getX() == x && p.getY() == y) return true;
         }
